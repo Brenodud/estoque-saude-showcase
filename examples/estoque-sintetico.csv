@@ -1,0 +1,5 @@
+unidade_ficticia,produto_ficticio,lote_ficticio,validade,saldo,estoque_minimo,consumo_medio_mensal
+Unidade A,Item 001,LOTE-EXEMPLO-1,2027-06-30,120,40,55
+Unidade A,Item 002,LOTE-EXEMPLO-2,2027-02-28,18,30,42
+Unidade B,Item 001,LOTE-EXEMPLO-3,2027-08-31,75,35,38
+Unidade B,Item 003,LOTE-EXEMPLO-4,2026-12-31,9,20,25
