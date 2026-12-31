@@ -11,6 +11,8 @@ Este sistema nasceu para fechar essa lacuna: registrar a dispensação vinculada
 
 Pouco tempo depois, o uso do **e-SUS AF** se tornou obrigatório. Como a equipe já estava treinada neste sistema, em vez de trocar o fluxo de trabalho de uma vez, foi criada uma integração para que os registros feitos aqui alimentassem o e-SUS AF.
 
+Na época, ainda não havia acesso liberado a uma API oficial para essa integração. A solução foi mapear as requisições HTTPS da aplicação web — um trabalho de *sniffer*/engenharia reversa do fluxo de rede — e construir um adaptador a partir desse mapa. O uso dessa abordagem foi submetido à autorização dos responsáveis, em vez de ser tratado como atalho informal.
+
 ## O problema
 
 Controlar medicamentos e insumos distribuídos entre uma central e várias unidades exige responder, com confiabilidade:
